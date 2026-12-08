@@ -101,7 +101,27 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Doku Agentic Access](https://apis.io/agentic-access/doku/doku-agentic-access/)
+- [DOKU Agentic Access](https://apis.io/agentic-access/doku/doku-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [AccessTokenResponse](https://apis.io/schemas/doku/doku-access-token-response/)
+- [AccountBindingRequest](https://apis.io/schemas/doku/doku-account-binding-request/)
+- [Amount](https://apis.io/schemas/doku/doku-amount/)
+- [CheckoutPaymentRequest](https://apis.io/schemas/doku/doku-checkout-payment-request/)
+- [CheckoutPaymentResponse](https://apis.io/schemas/doku/doku-checkout-payment-response/)
+- [CreateVaRequest](https://apis.io/schemas/doku/doku-create-va-request/)
+- [DebitPaymentRequest](https://apis.io/schemas/doku/doku-debit-payment-request/)
+- [QrisGenerateRequest](https://apis.io/schemas/doku/doku-qris-generate-request/)
+- [SnapResponse](https://apis.io/schemas/doku/doku-snap-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Doku Context](https://apis.io/jsonld/doku/doku-context/)
 
 #### Collections (12)
 
@@ -120,38 +140,51 @@ Postman and Open Collection request collections.
 - [DOKU Payment Access Token QRIS API](https://apis.io/collections/doku/postman-doku-qris-api/)
 - [DOKU Payment Access Token Virtual Account API](https://apis.io/collections/doku/postman-doku-virtual-account-api/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Doku Overlay](https://apis.io/overlays/doku/doku-overlay/)
+- [DOKU Access Token Api Phrasing Overlay](https://apis.io/overlays/doku/doku-access-token-api-phrasing-overlay/)
+- [DOKU Checkout Api Phrasing Overlay](https://apis.io/overlays/doku/doku-checkout-api-phrasing-overlay/)
+- [DOKU Direct Debit E Wallet Api Phrasing Overlay](https://apis.io/overlays/doku/doku-direct-debit-e-wallet-api-phrasing-overlay/)
+- [DOKU Overlay](https://apis.io/overlays/doku/doku-overlay/)
+- [DOKU Payout Api Phrasing Overlay](https://apis.io/overlays/doku/doku-payout-api-phrasing-overlay/)
+- [DOKU Qris Api Phrasing Overlay](https://apis.io/overlays/doku/doku-qris-api-phrasing-overlay/)
+- [DOKU Virtual Account Api Phrasing Overlay](https://apis.io/overlays/doku/doku-virtual-account-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DOKU API Rules](https://apis.io/rules/doku/doku-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Doku Authentication](https://apis.io/security/doku/doku-authentication/)
-- [Doku Domain Security](https://apis.io/security/doku/doku-domain-security/)
-- [Doku Trust Center](https://apis.io/security/doku/doku-trust-center/)
-- [Doku Vulnerability Disclosure](https://apis.io/security/doku/doku-vulnerability-disclosure/)
+- [DOKU Authentication](https://apis.io/security/doku/doku-authentication/)
+- [DOKU Domain Security](https://apis.io/security/doku/doku-domain-security/)
+- [DOKU Trust Center](https://apis.io/security/doku/doku-trust-center/)
+- [DOKU Vulnerability Disclosure](https://apis.io/security/doku/doku-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Doku Plans Pricing](https://apis.io/plans/doku/doku-plans-pricing/)
+- [DOKU Plans Pricing](https://apis.io/plans/doku/doku-plans-pricing/)
+- [DOKU Price Estimates](https://apis.io/plans/doku/doku-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Doku Rate Limits](https://apis.io/rate-limits/doku/doku-rate-limits/)
+- [DOKU Rate Limits](https://apis.io/rate-limits/doku/doku-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Doku Finops](https://apis.io/finops/doku/doku-finops/)
+- [DOKU Finops](https://apis.io/finops/doku/doku-finops/)
 
 ## Where to find this API
 
@@ -163,6 +196,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.doku.com/en-us/pricing)
 - [Sign up](https://dashboard.doku.com/bo/registration)
 - [Support](https://help.doku.com/en/support/home)
+- [Changelog](https://docs.doku.com/changelog)
 - [Blog](https://www.doku.com/en-us/blog)
 - [Compliance](https://docs.doku.com/security/licenses)
 - [Terms of service](https://dashboard.doku.com/doku-agreement/terms-and-conditions)
@@ -172,31 +206,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.5** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 53.6 |
-| Contract governance | 18.2 |
-| Operational transparency | 44.7 |
+| Discoverability | 75.0 |
+| Contract quality | 55.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 74.4 |
-| Access clarity | 68.4 |
+| Access clarity | 95.7 |
 
-**Agent readiness 32.8** — agent-ready
+**Agent readiness 47.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
-| MCP Server | — |
+| MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -208,6 +242,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.1** — Payments
 
